@@ -5,7 +5,8 @@ using namespace std; // written ONCE, here
 
 enum class Priority { Critical, Essential, Residential, Industrial };
 
-struct Area {           // internal, loaded from areas.csv
+class Area {            // internal, loaded from areas.csv
+public:
     int id;             // 0 = power source; ids are 0..N-1 with no gaps
     string name;
     Priority priority;
@@ -13,7 +14,8 @@ struct Area {           // internal, loaded from areas.csv
     float x, y;         // map position
 };
 
-struct Line {           // internal, loaded from lines.csv
+class Line {            // internal, loaded from lines.csv
+public:
     int from, to;       // undirected: (a,b) is the same line as (b,a)
     int buildCost;
     bool working;
