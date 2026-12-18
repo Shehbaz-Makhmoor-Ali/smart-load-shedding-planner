@@ -1,0 +1,11 @@
+id,name,priority,demandMW,x,y
+0,Power Plant,Essential,0,70,240
+1,City Hospital,Critical,10,210,90
+2,Central School,Essential,6,210,240
+3,Main Market,Residential,8,210,400
+4,Sector A,Residential,9,390,90
+5,Sector B,Residential,7,390,240
+6,Textile Factory,Industrial,12,390,400
+7,Steel Mill,Industrial,14,580,400
+8,Sector C,Residential,6,580,240
+9,Fire Station,Critical,4,580,90
