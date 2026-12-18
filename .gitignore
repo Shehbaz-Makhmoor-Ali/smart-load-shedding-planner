@@ -1,0 +1,10 @@
+build/
+imgui.ini
+data/usage_log.csv
+
+# Generated build files
+build*/
+imgui.ini
+
+# Runtime simulation output
+data/usage_log.csv
